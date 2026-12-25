@@ -13,7 +13,7 @@ HEADER = """\
 <center>
 <div class="narrow">
 <h4>Bay Area Community Orchestras</h4>
-<p>Current as of April 2020, assuming we ever leave our homes again.</p>
+<p>Current as of January 2026.</p>
 """
 
 with open("orchestras.csv", mode="rt") as csv_in:
@@ -29,5 +29,5 @@ with open("orchestras.html", mode="wt") as html_out:
 	for o in orchestras:
 		html_out.write(fs.format(**o))
 	html_out.write("<br/><br/>\n")
-	html_out.write("""<p><font class="note">Send omissions/changes to natechols at gmail dot com (or better yet, submit a pull request with changes to the CSV file this is based on).</font><p>\n""")
+	html_out.write("""<p><font class="note">Send omissions/changes to natechols at gmail dot com.</font><p>\n""")
 	html_out.write("\n</body>\n</html>")
