@@ -34,6 +34,12 @@ pre {
 	font-weight: bold;
 }
 
+font.header2 {
+        font-size: 10pt;
+        font-style: italic;
+	text-decoration: underline;
+}
+
 font.note {
 	color: #00FF00;
 	font-size: 10pt;
